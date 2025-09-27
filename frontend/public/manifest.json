@@ -1,0 +1,22 @@
+{
+  "short_name": "Perfect Training",
+  "name": "PERFECT TRAINING - Plateforme d'apprentissage",
+  "description": "Plateforme d'apprentissage en ligne moderne et interactive pour étudiants et professeurs",
+  "icons": [
+    {
+      "src": "perfect-training-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "perfect-training-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6366f1",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary"
+}
